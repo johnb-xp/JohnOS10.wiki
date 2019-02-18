@@ -1,0 +1,6 @@
+JohnOS 1 through 9 were made using Scratch, and can be found here:
+https://sites.google.com/site/johnosupdate/home/download
+
+Because they were on Scratch, they were always open-source projects. Unfortunately, with the release of Scratch 3 they stopped working properly. You can still download the Scratch 2 offline editor and import the compiled Flash versions.
+
+I wasn't sure what to do with JohnOS 10, or how to open-source it when I started, but I have been using GitHub more lately and decided I would release it on GitHub.
